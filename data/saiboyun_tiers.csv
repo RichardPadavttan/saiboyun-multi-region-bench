@@ -1,0 +1,17 @@
+plan_name,category,quota_gb,device_limit,speed_limit_mbps,month_cny,quarter_cny,half_year_cny,year_cny,two_year_cny,three_year_cny,onetime_cny
+轻量套餐,periodic,120,5,60,3.00,8.65,16.50,30.00,57.00,81.00,
+入门套餐,periodic,320,6,150,6.00,17.50,33.00,60.00,114.00,162.00,
+基础套餐,periodic,520,7,200,9.00,25.90,49.50,90.00,171.00,243.00,
+进阶套餐,periodic,750,9,300,12.00,34.50,66.00,120.00,228.00,324.00,
+高级套餐,periodic,1066,11,400,16.00,46.00,88.00,160.00,304.00,432.00,
+豪华套餐,periodic,2077,16,500,28.00,81.00,154.00,280.00,532.00,756.00,
+超级套餐,periodic,3088,22,unlimited,42.00,121.00,231.00,420.00,798.00,1134.00,
+究极套餐,periodic,5099,27,unlimited,69.00,198.00,379.00,690.00,1311.00,1863.00,
+按量付费100G,onetime,100,unlimited,150,,,,,,,8.00
+按量付费500G,onetime,500,unlimited,200,,,,,,,38.00
+按量付费1000G,onetime,1000,unlimited,300,,,,,,,68.00
+按量付费2000G,onetime,2000,unlimited,400,,,,,,,128.00
+按量付费5000G,onetime,5000,unlimited,unlimited,,,,,,,298.00
+奈飞体验套餐:Netflix五人车+320G流量,bundle_netflix,320,14,unlimited,,104.00,206.00,,,,
+奈飞轻量套餐:Netflix五人车+520G流量,bundle_netflix,520,16,unlimited,,112.00,222.00,,,,
+奈飞高级套餐:Netflix五人车+1066G流量,bundle_netflix,1066,18,unlimited,,131.00,260.00,,,,
